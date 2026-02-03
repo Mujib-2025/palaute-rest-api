@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "nimi": "Matti",
+    "viesti": "Hyvä palvelu"
+  },
+  {
+    "id": 2,
+    "nimi": "Liisa",
+    "viesti": "Toimii hyvin"
+  }
+]
